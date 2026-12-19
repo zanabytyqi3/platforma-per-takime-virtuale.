@@ -1,0 +1,1 @@
+# platforma-per-takime-virtuale.
