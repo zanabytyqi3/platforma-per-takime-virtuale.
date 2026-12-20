@@ -101,3 +101,7 @@ Përdoruesit e rinj mund të trajnohen me një udhëzues të shkurtër ose një 
 Zgjedhja e platformës së duhur për takime virtuale ndikon drejtpërdrejt në cilësinë e komunikimit dhe të bashkëpunimit. Zoom, Microsoft Teams, Google Meet dhe Webex ofrojnë zgjidhje të provuara, ndërsa Jitsi Meet dhe BigBlueButton janë alternativa të vlefshme me kod të hapur.
 
 Zgjedhja më e mirë varet nga madhësia e grupit, mjetet ekzistuese, kërkesat e sigurisë dhe buxheti. Duke përdorur kriteret e këtij punimi dhe duke provuar platformën me një grup të vogël, çdo organizatë mund të marrë një vendim të mirë dhe të ndërtojë takime më efikase.
+
+## Krahasimi i platformave
+
+Platformat dallojnë nga njëra-tjetra për nga veçoritë, siguria dhe mënyra e përdorimit.
