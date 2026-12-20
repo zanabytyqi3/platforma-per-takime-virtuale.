@@ -4,9 +4,9 @@
 
 Ky projekt shqyrton platforma për takime virtuale, si: Zoom, Microsoft Teams, Google Meet, Cisco Webex, Jitsi Meet dhe BigBlueButton.
 
-## Qëllimi
+## Qellimi i projektit
 
-Qëllimi i projektit është krahasimi i këtyre platformave sipas veçorive, integrimit, sigurisë dhe kostos, për të kuptuar se cila platformë përshtatet më mirë me nevojat e përdoruesve.
+Ky projekt analizon dhe krahason platformat e ndryshme per takime virtuale.
 
 ## Përmbajtja
 
